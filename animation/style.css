@@ -1,0 +1,54 @@
+.container{
+    height: 500px;
+    width: 500px;
+    border: 3px solid red;
+    background-color: green;
+    
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    margin: 20px;
+    border: 2px solid orange;
+    background-color: aqua;
+    display: flex;
+    
+
+
+    animation-name: sachin;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-timing-function: ease;
+    /* animation-direction:alternate; */
+    animation-fill-mode: forwards;
+}
+
+/* @keyframes sachin {
+    from{
+        width: 150px;
+    }
+
+    to{
+        width: 300px;
+    }
+} */
+
+@keyframes sachin {
+    0%{
+        width: 20%;
+        background-color: aqua;
+    }
+    30%{
+        width: 40%;
+        background-color: aquamarine;
+    }
+    70%{
+        width: 70%;
+        background-color: blanchedalmond;
+    }
+    100%{
+        width: 90%;
+        background-color: skyblue;
+    }
+}

@@ -1,0 +1,22 @@
+.container{
+    height: 500px;
+    width: 500px;
+    border: 3px solid red;
+    background-color: green;
+    display: flex;
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    margin: 20px;
+    border: 2px solid orange;
+    background-color: aqua;
+    transition: transform 1s ease;
+
+}
+
+.box:hover{
+    transform: translateX(300px) rotate(360deg) scale(2) ;
+    background-color: brown;
+}
